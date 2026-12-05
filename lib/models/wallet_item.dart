@@ -28,6 +28,13 @@ enum WalletCategory {
     WalletCategory.note => 'Note',
   };
 
+  String get pluralLabel => switch (this) {
+    WalletCategory.ticket => 'Tickets',
+    WalletCategory.pass => 'Passes',
+    WalletCategory.receipt => 'Receipts',
+    WalletCategory.note => 'Notes',
+  };
+
   static WalletCategory fromString(String value) {
     return WalletCategory.values.firstWhere(
       (cat) => cat.name == value,

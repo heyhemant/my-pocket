@@ -337,24 +337,45 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
                   Expanded(
                     child: FilledButton.tonalIcon(
                       onPressed: _pickScreenshot,
+                      style: FilledButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(horizontal: 10),
+                      ),
                       icon: const Icon(Icons.photo_library_outlined, size: 18),
-                      label: const Text('Screenshot'),
+                      label: const Text(
+                        'Photo',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
                     ),
                   ),
                   const SizedBox(width: 8),
                   Expanded(
                     child: FilledButton.tonalIcon(
                       onPressed: _pickPdfOrFile,
+                      style: FilledButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(horizontal: 10),
+                      ),
                       icon: const Icon(Icons.picture_as_pdf_outlined, size: 18),
-                      label: const Text('PDF / File'),
+                      label: const Text(
+                        'PDF / File',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
                     ),
                   ),
                   const SizedBox(width: 8),
                   Expanded(
                     child: FilledButton.icon(
                       onPressed: () => _openAddNoteSheet(),
+                      style: FilledButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(horizontal: 10),
+                      ),
                       icon: const Icon(Icons.note_add_outlined, size: 18),
-                      label: const Text('Note'),
+                      label: const Text(
+                        'Note',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
                     ),
                   ),
                 ],
@@ -385,7 +406,7 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
             Padding(
               padding: const EdgeInsets.only(right: 8),
               child: ChoiceChip(
-                label: Text('${cat.label}s'),
+                label: Text(cat.pluralLabel),
                 selected: ctrl.categoryFilter == cat,
                 onSelected: (_) => ctrl.setCategoryFilter(
                   ctrl.categoryFilter == cat ? null : cat,

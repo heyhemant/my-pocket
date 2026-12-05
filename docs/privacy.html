@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — My Pocket</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #0f766e;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1116;
+        --card: #171c24;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #2dd4bf;
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.9rem;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Privacy Policy for My Pocket</h1>
+      <p class="meta">Last updated: December 5, 2026 &middot; Developer: Hemant Kumar</p>
+
+      <p>
+        <strong>My Pocket</strong> is an offline-first temporary wallet app designed to store
+        your tickets, passes, receipts, screenshots, PDFs, and quick notes locally on your device.
+        Your privacy is central to how the app works: we do not operate user accounts, backend
+        servers, analytics trackers, or advertisements.
+      </p>
+
+      <h2>1. Information You Choose to Store</h2>
+      <p>
+        My Pocket only accesses files, images, or text when you explicitly import them, paste from
+        your clipboard, or share them to My Pocket from another app via your device's Share menu:
+      </p>
+      <ul>
+        <li><strong>Images &amp; Screenshots:</strong> Copied into the app's private local storage directory so they remain available offline.</li>
+        <li><strong>PDF Documents:</strong> Copied into the app's private local storage directory for offline viewing and text extraction.</li>
+        <li><strong>Notes &amp; Clipboard Snippets:</strong> Clipboard contents are read only when you open the Quick Note screen or tap the Paste button.</li>
+      </ul>
+
+      <h2>2. On-Device Processing (OCR, QR &amp; Date Extraction)</h2>
+      <p>
+        Text recognition (OCR), barcode/QR scanning, PDF text parsing, and date/time detection are
+        performed locally on your device. Extracted metadata (such as event date, seat/PNR details,
+        and category) is stored solely in a local SQLite database on your device.
+      </p>
+      <p>
+        My Pocket uses Google ML Kit on-device vision libraries for text and barcode recognition.
+        No ticket images, PDFs, or personal notes are uploaded to our servers. Standard Google Play
+        Services diagnostic behavior, if any, is governed by Google's Privacy Policy.
+      </p>
+
+      <h2>3. Data Retention &amp; Automatic Deletion</h2>
+      <p>
+        Items stored in My Pocket are temporary by design. Unpinned items automatically expire and
+        are permanently deleted from both the local database and local file vault after
+        <strong>7 days</strong> (or 24 hours after an upcoming event's scheduled time, whichever is
+        later). You can also delete ("Toss") any item immediately at any time, or uninstall the app
+        to remove all locally stored data.
+      </p>
+
+      <h2>4. Data Sharing &amp; Third Parties</h2>
+      <p>
+        We do not sell, rent, or share your files, screenshots, notes, or extracted metadata with
+        third parties. The app contains no third-party ad networks.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        My Pocket is a general utility application and does not knowingly collect personal
+        information from children under 13.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or My Pocket, please open an issue or
+        contact the developer via the project repository:
+        <a href="https://github.com/heyhemant/my-pocket">https://github.com/heyhemant/my-pocket</a>.
+      </p>
+    </article>
+  </main>
+</body>
+</html>
