@@ -75,7 +75,7 @@ void main() {
     );
     await tester.pump();
 
-    expect(find.text('Temp Wallet'), findsOneWidget);
+    expect(find.text('My Pocket'), findsOneWidget);
     expect(find.text('Up Next'), findsOneWidget);
     expect(find.text('Pushpa 2 IMAX'), findsOneWidget);
     expect(find.text('Everything Else'), findsOneWidget);

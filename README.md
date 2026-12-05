@@ -1,4 +1,4 @@
-# Temp Wallet
+# My Pocket
 
 An offline-first temporary wallet Flutter app for screenshots, PDFs, tickets, passes, receipts, and copied notes that auto-expires after 7 days (or 24 hours after a future event ends).
 

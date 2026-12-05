@@ -54,7 +54,7 @@ class _TempWalletAppState extends State<TempWalletApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Temp Wallet',
+      title: 'My Pocket',
       debugShowCheckedModeBanner: false,
       theme: WalletTheme.light(),
       darkTheme: WalletTheme.dark(),

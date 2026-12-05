@@ -53,7 +53,7 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
       onFilesReceived: (files) async {
         final count = await widget.controller.importSharedFiles(files);
         if (mounted && count > 0) {
-          _showSnack('Saved $count shared item(s) to your Temp Wallet');
+          _showSnack('Saved $count shared item(s) to My Pocket');
         }
       },
     );
@@ -205,7 +205,7 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 const Text(
-                  'Temp Wallet',
+                  'My Pocket',
                   style: TextStyle(fontWeight: FontWeight.w800),
                 ),
                 Text(
@@ -424,7 +424,7 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
             ),
             const SizedBox(height: 16),
             Text(
-              isFiltered ? 'No matching items' : 'Your Temp Wallet is empty',
+              isFiltered ? 'No matching items' : 'My Pocket is empty',
               style: theme.textTheme.titleMedium?.copyWith(
                 fontWeight: FontWeight.w700,
               ),
