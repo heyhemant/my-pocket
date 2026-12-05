@@ -1,4 +1,4 @@
-package com.hemant.tempwallet.temp_wallet
+package com.boringproject.mypocket
 
 import io.flutter.embedding.android.FlutterActivity
 
